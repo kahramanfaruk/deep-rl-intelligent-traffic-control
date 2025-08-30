@@ -1,0 +1,11 @@
+{
+    "learning_rate": 0.000407016941864816,
+    "n_steps": 10,
+    "gamma": 0.9441388759635441,
+    "gae_lambda": 0.9960911579412288,
+    "ent_coef": 0.0800826934628861,
+    "vf_coef": 0.4399949804125757,
+    "max_grad_norm": 4.937999706254451,
+    "use_rms_prop": true,
+    "normalize_advantage": false
+}

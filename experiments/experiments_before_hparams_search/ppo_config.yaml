@@ -1,0 +1,26 @@
+default:
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 64
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  total_timesteps: 200000
+
+  # NEW: Obstacle injection control
+  add_static_car: true
+  add_pedestrian: true
+  add_drunken_pedestrian: true
+
+runs:
+  - run_id: "ppo_run_1"
+    notes: "First attempt"
+  - run_id: "ppo_run_2"
+    notes: "Second attempt"
+  - run_id: "ppo_run_3"
+    notes: "Third attempt"
+  - run_id: "ppo_run_4"
+    notes: "Fourth attempt"
+  - run_id: "ppo_run_5"
+    notes: "Fifth attempt"

@@ -1,0 +1,13 @@
+numpy==1.26.1
+pandas==2.2.2
+matplotlib==3.8.0
+seaborn==0.13.2
+scipy==1.15.2
+natsort==8.4.0
+wandb==0.19.9
+rliable==1.2.0
+libsumo==1.22.0
+stable-baselines3==2.6.0
+sumo-rl==1.4.5
+pyyaml==6.0.1
+gymnasium==1.1.1

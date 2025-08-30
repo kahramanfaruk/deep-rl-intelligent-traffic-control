@@ -1,0 +1,9 @@
+{
+    "learning_rate": 0.001773135062970229,
+    "exploration_initial_eps": 0.8390594267051474,
+    "exploration_final_eps": 0.025882203478716743,
+    "exploration_fraction": 0.5242115807346281,
+    "buffer_size": 50000,
+    "batch_size": 64,
+    "target_update_interval": 2000
+}

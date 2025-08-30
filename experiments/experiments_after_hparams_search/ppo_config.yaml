@@ -1,0 +1,25 @@
+default:
+  learning_rate: 0.0002720289305415524
+  n_steps: 256
+  batch_size: 128
+  n_epochs: 16
+  gamma: 0.9005298159556516
+  gae_lambda: 0.9102283495222031
+  clip_range: 0.16382474338730682
+  total_timesteps: 200000
+  ent_coef: 0.09935192654088167
+  vf_coef: 0.9945989665987933
+  max_grad_norm: 3.366588511946227
+  seed: 42
+
+runs:
+  - run_id: "hparams_ppo_run_1"
+    notes: "First attempt"
+  - run_id: "hparams_ppo_run_2"
+    notes: "Second attempt"
+  - run_id: "hparams_ppo_run_3"
+    notes: "Third attempt"
+  - run_id: "hparams_ppo_run_4"
+    notes: "Fourth attempt"
+  - run_id: "hparams_ppo_run_5"
+    notes: "Fifth attempt"
